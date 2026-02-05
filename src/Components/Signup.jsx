@@ -12,7 +12,7 @@ function Signup() {
     const handlesubmit = async(e)=>{
         e.preventDefault()
         try{
-            const res = await axios.post("http://localhost:8080/api/signup",
+            const res = await axios.post("https://student-backend-qkbv.onrender.com/api/signup",
                 {name,email,password}
             )
             console.log(res.data)

@@ -17,7 +17,7 @@ function StudentControl() {
   // 🔹 GET students
   const fetchStudents = async () => {
     try {
-      const res = await axios.get("http://localhost:8080/api/get")
+      const res = await axios.get("https://student-backend-qkbv.onrender.com/api/get")
       setStudent(res.data.data)
     } catch (error) {
       console.error("Error in fetching student:", error.message)
@@ -31,7 +31,7 @@ function StudentControl() {
   // 🔹 DELETE student
   const deleteStudent = async (id) => {
     try {
-      await axios.delete(`http://localhost:8080/api/delete/${id}`)
+      await axios.delete(`https://student-backend-qkbv.onrender.com/api/delete/${id}`)
       fetchStudents()
     } catch (error) {
       console.log("Error deleting student:", error.message)
@@ -55,7 +55,7 @@ function StudentControl() {
   const updateStudent = async (id) => {
     try {
       await axios.put(
-        `http://localhost:8080/api/put/${id}`,
+        `https://student-backend-qkbv.onrender.com/api/put/${id}`,
         editData
       )
       setEdit(null)

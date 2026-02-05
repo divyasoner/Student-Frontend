@@ -10,7 +10,7 @@ function Login() {
   const handlesubmit = async (e) => {
     e.preventDefault()
     try {
-      const res = await axios.post("http://localhost:8080/api/login", { email, password })
+      const res = await axios.post("https://student-backend-qkbv.onrender.com/api/login", { email, password })
       console.log(res.data)
       if (res.data.success) {
         alert("login successful")

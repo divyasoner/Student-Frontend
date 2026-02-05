@@ -15,7 +15,7 @@ function StudentForm() {
     const handlesubmit = async(e)=>{
         e.preventDefault()
         try{
-            const res=await axios.post("http://localhost:8080/api/add",
+            const res=await axios.post("https://student-backend-qkbv.onrender.com/api/add",
                 {name,age,city,course,college,email}
             )
             console.log(res.data)

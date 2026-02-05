@@ -1,7 +1,7 @@
 import React, { useState } from 'react'
 import axios from 'axios'
 import "./Signup.css";
-import {Link,useNavigate} from "react-router-dom"
+import {useNavigate} from "react-router-dom"
 function StudentForm() {
     const[name,setName]=useState("")
     const[age,setAge]=useState("")
